@@ -14,3 +14,4 @@ total_segundos = (dias * 24 * 60 * 60) + (horas * 60 * 60) + (minutos * 60) + se
 print("!"+"="*65+"!")
 print("|"+"O total em segundos é: %5.2f" %total_segundos+" "*33 +"|")
 print("!"+"="*65+"!")
+print ("fim")
